@@ -4,7 +4,7 @@ Bem-vindo a este repositório de exemplo!
 
 ## O que é um Pull Request?
 
-Um Pull Requets (PR) é uma forma de propor mudanças em um repositório.
+Um Pull Request (PR) é uma forma de propor mudanças em um repositório.
 Você cria uma branch, faz suas alterações, e abre um PR para revisão.
 
 ## Como contribuir
